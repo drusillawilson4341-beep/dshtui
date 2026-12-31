@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+state=$(git rev-parse --git-path dshtui-chat)
+exec cargo run --quiet --locked --manifest-path Cargo.toml -- --project-chat "$state"

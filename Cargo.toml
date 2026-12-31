@@ -1,0 +1,16 @@
+[package]
+name = "dshtui"
+version = "0.1.0"
+edition = "2024"
+license = "AGPL-3.0-only"
+description = "Terminal chat and task queue for dsh and dsho"
+
+[dependencies]
+ratatui = { version = "0.30", features = ["unstable-rendered-line-info"] }
+crossterm = "0.29"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+zstd = "0.13"
+unicode-segmentation = "1"
+unicode-width = "0.2"
+ansi-to-tui = { version = "9", default-features = false }
